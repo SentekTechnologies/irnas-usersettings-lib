@@ -16,7 +16,7 @@ manifest:
       remote: nrfconnect
       # IMPORTANT: When changing NCS revision you need to change revision of
       # Zephyr project below so it matches.
-      revision: v2.9.0
+      revision: v3.4.0
       import:
         name-allowlist:
           # Ignore NCS private repos, keep this list sorted alphabetically.
@@ -30,6 +30,7 @@ manifest:
           # - coremark
           # - doc-internal
           # - dragoon
+          - hostap
           # - jsoncpp
           # - matter
           - mbedtls # Required for nRF9160 and nRF7002 projects, can be disabled for others.
@@ -41,10 +42,10 @@ manifest:
           - nrfxlib
           - oberon-psa-crypto
           # - openthread
-          - psa-arch-tests
           # - pigweed
-          # - psa-arch-tests
+          - psa-arch-tests
           - qcbor
+          - t_cose
           # - sidewalk
           # - soc-hwmv1
           # - suit-generator
@@ -57,7 +58,7 @@ manifest:
     - name: zephyr
       remote: nrfconnect
       repo-path: sdk-zephyr
-      revision: v3.7.99-ncs2
+      revision: ncs-v3.4.0
       import:
         # In addition to the zephyr repository itself, NCS also
         # imports the contents of zephyr/west.yml at the above
@@ -85,6 +86,7 @@ manifest:
           # - babblesim_ext_libCryptov1
           # - bsim
           - cmsis
+          - cmsis_6
           # - cmsis-dsp
           # - cmsis-nn
           # - edtt
@@ -113,7 +115,6 @@ manifest:
           # - hal_ti
           # - hal_wurthelektronik
           # - hal_xtensa
-          - hostap
           # - liblc3
           # - libmetal
           # - littlefs
@@ -130,8 +131,8 @@ manifest:
           # - percepio
           - picolibc
           - segger
-          - tinycrypt
           # - trusted-firmware-a
           # - trusted-firmware-m
           # - uoscore-uedhoc
+          - tf-psa-crypto
           - zcbor
